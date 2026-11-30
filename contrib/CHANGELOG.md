@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.2.0 (unreleased)
+  - [CHG] The version check reads `contrib/bbguildgw2.json` from this repository on GitHub instead of avathar.be; the file is updated in each release commit
+
 ## 2.1.0 22/09/2026
   - [NEW] Added a full EPV/unit/functional/smoke/integration test suite (#5)
   - [FIX] Missing `bb_portal_tabs` seed row in the guild-view functional test fixture
