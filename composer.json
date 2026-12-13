@@ -3,8 +3,8 @@
   "type": "phpbb-extension",
   "description": "Guild Wars 2 game plugin for bbGuild. Provides GW2 professions, races, and factions.",
   "homepage": "https://github.com/avatharbe/bbguildgw2",
-  "version": "2.1.0",
-  "time": "2026-09-22",
+  "version": "2.2.0-rc1",
+  "time": "2026-12-13",
   "license": "GPL-2.0-only",
   "authors": [
     {
@@ -25,7 +25,7 @@
     "display-name": "bbGuild - Guild Wars 2",
     "soft-require": {
       "phpbb/phpbb": ">=3.3.0,<3.4.0@dev",
-      "avathar/bbguild": ">=2.1.0"
+      "avathar/bbguild": ">=2.2.0-rc1"
     },
     "version-check": {
       "host": "raw.githubusercontent.com",
